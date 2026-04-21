@@ -1,0 +1,12 @@
+﻿# 컴파일된 바이너리
+*.exe
+
+# 앱 설정 파일 (OCID 정보 포함 - 개인정보)
+settings.json
+
+# PowerShell 임시파일
+*.ps1xml
+
+# Windows 시스템 파일
+Thumbs.db
+Desktop.ini
